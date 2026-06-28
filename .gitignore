@@ -1,0 +1,13 @@
+# Pastas de dependências
+node_modules/
+bin/
+target/
+
+# Arquivos do sistema
+.DS_Store
+.vscode/
+.idea/
+
+# Logs e arquivos temporários
+*.log
+.env
